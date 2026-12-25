@@ -4,6 +4,7 @@ Newest first. Each version has a git tag with the same name.
 
 | Version | When (IST) | What changed |
 | --- | --- | --- |
+| auto-8 | 25 Dec 2026, 22:02 | feat(web): add an about page where the last answers are a trade (20235ee) |
 | auto-7 | 25 Dec 2026, 21:56 | feat(web): tonight's line, first words, a kind way out and a new landing page (5eb8fce) |
 | auto-6 | 25 Dec 2026, 21:49 | feat: match anywhere in the world from a real 3D globe (9837b76) |
 | auto-5 | 25 Dec 2026, 21:29 | docs: settle eight decisions, demo work is reused in the real app (b3635f5) |
