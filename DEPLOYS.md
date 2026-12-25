@@ -4,6 +4,7 @@ Newest first. Each version has a git tag with the same name.
 
 | Version | When (IST) | What changed |
 | --- | --- | --- |
+| auto-14 | 25 Dec 2026, 22:45 | fix(web): keep a quick exit closed when the browser restores an old page (920ab00) |
 | auto-13 | 25 Dec 2026, 22:40 | feat: choose who to meet by region, nearby or anywhere, with a livelier slider (ef820a8) |
 | auto-12 | 25 Dec 2026, 22:30 | test: check the goodbye message by its text (5d34adc) |
 | auto-10 | 25 Dec 2026, 22:14 | feat(web): fill the chat gaps, add safety tools and make it installable (525dbfa) |
