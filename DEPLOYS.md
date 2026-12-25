@@ -4,6 +4,7 @@ Newest first. Each version has a git tag with the same name.
 
 | Version | When (IST) | What changed |
 | --- | --- | --- |
+| auto-5 | 25 Dec 2026, 21:29 | docs: settle eight decisions, demo work is reused in the real app (b3635f5) |
 | auto-4 | 25 Dec 2026, 21:19 | feat(web): let people set how far away a match may be (f1c483b) |
 | auto-3 | 25 Dec 2026, 21:06 | chore: make VS Code settings work where biome.exe is blocked (d88b584) |
 | auto-2 | 25 Dec 2026, 20:56 | ci: pin the runner with Postgres 16 and lint Markdown locally (cd95cc9) |
