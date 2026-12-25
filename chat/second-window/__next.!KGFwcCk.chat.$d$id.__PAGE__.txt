@@ -1,0 +1,37 @@
+1:"$Sreact.fragment"
+2:"/orbiit-demo/_next/static/chunks/3d2kpmqec_ufu.js"
+3:I[74339,["$2"],"PressSounds"]
+4:I[41723,["$2"],"default"]
+5:I[40385,["$2"],"default"]
+6:"/orbiit-demo/_next/static/chunks/0mwiw1g4cqgbd.js"
+7:I[79582,["$2","$6"],""]
+b:"/orbiit-demo/_next/static/chunks/3_l86n0etq24k.js"
+c:I[57006,["$2","$b"],"Shell"]
+14:"/orbiit-demo/_next/static/chunks/0nikguzph26em.js"
+15:I[43319,["$2","$b","$14"],"ChatPage"]
+16:I[93783,["$2"],"OutletBoundary"]
+17:"$Sreact.suspense"
+1a:"ViewportBoundary"
+1b:I[93783,["$2"],"$1a"]
+1c:"MetadataBoundary"
+1d:I[93783,["$2"],"$1c"]
+1e:I[34261,["$2"],"IconMark"]
+:HL["/orbiit-demo/_next/static/chunks/42k32i-o5h0fo.css","style"]
+9:X
+10:X
+10:C
+13:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L15",null,{"id":"second-window"}],[["$","script","script-0",{"src":"/orbiit-demo/_next/static/chunks/0nikguzph26em.js","async":true}]],["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]]}],"p":"$@19","v":null,"s":"$9"}}]]
+11:[["children",{"s":{"n":"id","t":"d","k":"second-window","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@12","v":"$10","s":"$9"},"c":"$Q13"}]]
+e:[["children",{"s":"chat","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@f","v":"$10","s":"$9"},"c":"$Q11"}]]
+a:[["children",{"s":"(app)","h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/orbiit-demo/_next/static/chunks/3_l86n0etq24k.js","async":true}]],["$","$Lc",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[["$","main",null,{"className":"focus center","children":[["$","h1",null,{"className":"o-title","children":"There's nothing here"}],["$","p",null,{"className":"o-body","children":"The link may be old, or typed wrong."}],["$","$L7",null,{"href":"/","className":"o-btn","children":"Go home"}]]}],[]]}]}]]}],"p":"$@d","v":null,"s":"$9"},"c":"$Qe"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/orbiit-demo/_next/static/chunks/42k32i-o5h0fo.css","precedence":"next"}],["$","script","script-0",{"src":"/orbiit-demo/_next/static/chunks/3d2kpmqec_ufu.js","async":true}]],["$","html",null,{"lang":"en","data-theme":"paper","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(()=>{let t=null;try{t=localStorage.getItem('orbit-theme')}catch{}\nif(![\"paper\",\"night\",\"blush\",\"citrus\",\"candy\",\"rain\",\"slate\",\"velvet\",\"sage\",\"ink\"].includes(t))t=matchMedia('(prefers-color-scheme: dark)').matches?'night':'paper';\ndocument.documentElement.dataset.theme=t})()"}}]}],["$","body",null,{"className":"o-page","children":[["$","$L3",null,{}],["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[["$","main",null,{"className":"focus center","children":[["$","h1",null,{"className":"o-title","children":"There's nothing here"}],["$","p",null,{"className":"o-body","children":"The link may be old, or typed wrong."}],["$","$L7",null,{"href":"/","className":"o-btn","children":"Go home"}]]}],[]]}]]}]]}]]}],"p":"$@8","v":null,"s":"$9"},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1b",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}]]}],["$","$L1d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Chat · Orbit"}],["$","meta","1",{"name":"description","content":"Talk first. The face comes later."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/orbiit-demo/icon.svg?icon.2fmwk97k5jvq-.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1e","4",{}]]}]}],null]}],null]}],"p":"$@1f","v":null,"s":"$9"}},"u":"$@20","b":"3qJkWYAvsTt6KRO6qG1PZ"}
+18:null
+9:300
+20:true
+9:C
+12:"$undefined"
+f:"$undefined"
+d:"$undefined"
+8:"$undefined"
+1f:"$undefined"
+19:"$undefined"
