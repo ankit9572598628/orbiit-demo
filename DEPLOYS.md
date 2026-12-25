@@ -4,6 +4,7 @@ Newest first. Each version has a git tag with the same name.
 
 | Version | When (IST) | What changed |
 | --- | --- | --- |
+| auto-12 | 25 Dec 2026, 22:30 | test: check the goodbye message by its text (5d34adc) |
 | auto-10 | 25 Dec 2026, 22:14 | feat(web): fill the chat gaps, add safety tools and make it installable (525dbfa) |
 | auto-9 | 25 Dec 2026, 22:05 | feat(web): plan to meet without phone numbers, and keep contact details safe (4363c6b) |
 | auto-8 | 25 Dec 2026, 22:02 | feat(web): add an about page where the last answers are a trade (20235ee) |
