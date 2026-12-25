@@ -4,6 +4,7 @@ Newest first. Each version has a git tag with the same name.
 
 | Version | When (IST) | What changed |
 | --- | --- | --- |
+| auto-3 | 25 Dec 2026, 21:06 | chore: make VS Code settings work where biome.exe is blocked (d88b584) |
 | auto-2 | 25 Dec 2026, 20:56 | ci: pin the runner with Postgres 16 and lint Markdown locally (cd95cc9) |
 | demo-v2 | 25 Dec 2026, 20:44 | Rooms, events, voice notes, video call, meetups, details, hosts and Orbit's AI, about, safety and legal pages. Fixes for phone layout |
 | demo-v1 | 25 Dec 2026, 18:14 | First demo: landing, three mock accounts, setup, mood matching, text chat with the ring, unlocks, block, report, ten themes |
