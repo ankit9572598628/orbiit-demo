@@ -1,1 +1,0 @@
-self.__SSG_MANIFEST=new Set(["\u002F[guide]","\u002Fchat\u002F[id]","\u002Fchat\u002F[id]\u002Fabout","\u002Fchat\u002F[id]\u002Fcall","\u002Fchat\u002F[id]\u002Fmeet","\u002Fevent\u002F[id]","\u002Froom\u002F[id]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
