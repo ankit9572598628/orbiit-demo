@@ -4,6 +4,7 @@ Newest first. Each version has a git tag with the same name.
 
 | Version | When (IST) | What changed |
 | --- | --- | --- |
+| auto-28 | 26 Dec 2026, 15:19 | Merge pull request #4 from ankit9572598628/docs/handover (15f138a) |
 | auto-26 | 26 Dec 2026, 14:03 | Merge pull request #3 from ankit9572598628/account-and-admin-live (0fbd663) |
 | auto-24 | 26 Dec 2026, 13:20 | Merge pull request #2 from ankit9572598628/seo (98b4408) |
 | auto-15 | 25 Dec 2026, 22:48 | docs: session notes for 25 december (ba1a2d0) |
