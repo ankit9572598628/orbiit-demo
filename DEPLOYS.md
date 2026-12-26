@@ -4,6 +4,7 @@ Newest first. Each version has a git tag with the same name.
 
 | Version | When (IST) | What changed |
 | --- | --- | --- |
+| auto-32 | 26 Dec 2026, 15:33 | Merge pull request #6 from ankit9572598628/fix/chess-colours (140be4f) |
 | auto-30 | 26 Dec 2026, 15:29 | Merge pull request #5 from ankit9572598628/game-rooms (c8b9308) |
 | auto-28 | 26 Dec 2026, 15:19 | Merge pull request #4 from ankit9572598628/docs/handover (15f138a) |
 | auto-26 | 26 Dec 2026, 14:03 | Merge pull request #3 from ankit9572598628/account-and-admin-live (0fbd663) |
