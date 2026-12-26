@@ -4,6 +4,7 @@ Newest first. Each version has a git tag with the same name.
 
 | Version | When (IST) | What changed |
 | --- | --- | --- |
+| auto-39 | 26 Dec 2026, 20:09 | Merge pull request #9 from ankit9572598628/docs/handover-halt (a5ed652) |
 | auto-37 | 26 Dec 2026, 18:33 | Merge pull request #8 from ankit9572598628/more-games (4f9264d) |
 | auto-34 | 26 Dec 2026, 15:36 | Merge pull request #7 from ankit9572598628/fix/chess-colours-back (bfc1a62) |
 | auto-32 | 26 Dec 2026, 15:33 | Merge pull request #6 from ankit9572598628/fix/chess-colours (140be4f) |
