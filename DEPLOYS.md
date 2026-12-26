@@ -4,6 +4,7 @@ Newest first. Each version has a git tag with the same name.
 
 | Version | When (IST) | What changed |
 | --- | --- | --- |
+| auto-37 | 26 Dec 2026, 18:33 | Merge pull request #8 from ankit9572598628/more-games (4f9264d) |
 | auto-34 | 26 Dec 2026, 15:36 | Merge pull request #7 from ankit9572598628/fix/chess-colours-back (bfc1a62) |
 | auto-32 | 26 Dec 2026, 15:33 | Merge pull request #6 from ankit9572598628/fix/chess-colours (140be4f) |
 | auto-30 | 26 Dec 2026, 15:29 | Merge pull request #5 from ankit9572598628/game-rooms (c8b9308) |
