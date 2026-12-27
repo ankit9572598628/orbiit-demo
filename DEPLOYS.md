@@ -4,6 +4,7 @@ Newest first. Each version has a git tag with the same name.
 
 | Version | When (IST) | What changed |
 | --- | --- | --- |
+| auto-50 | 28 Dec 2026, 02:53 | feat: Bitching section, For you and See translation (#11) (58496f0) |
 | auto-46 | 28 Dec 2026, 02:06 | feat: World chat, topics and stickers (#10) (03ce623) |
 | auto-39 | 26 Dec 2026, 20:09 | Merge pull request #9 from ankit9572598628/docs/handover-halt (a5ed652) |
 | auto-37 | 26 Dec 2026, 18:33 | Merge pull request #8 from ankit9572598628/more-games (4f9264d) |
