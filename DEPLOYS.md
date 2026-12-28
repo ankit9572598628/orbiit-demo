@@ -4,6 +4,7 @@ Newest first. Each version has a git tag with the same name.
 
 | Version | When (IST) | What changed |
 | --- | --- | --- |
+| auto-75 | 28 Dec 2026, 16:19 | feat: add the pop theme (#22) (1f69bf9) |
 | auto-73 | 28 Dec 2026, 16:16 | feat: show who you wanted to be beside what strangers saw (#21) (ec166f8) |
 | auto-71 | 28 Dec 2026, 15:14 | feat: add glow to the real service, closed until it is opened (#20) (7921f92) |
 | auto-68 | 28 Dec 2026, 14:11 | feat(web): choose who to be tonight, and see if a stranger saw it (#19) (22a693a) |
