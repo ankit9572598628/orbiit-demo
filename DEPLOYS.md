@@ -4,6 +4,7 @@ Newest first. Each version has a git tag with the same name.
 
 | Version | When (IST) | What changed |
 | --- | --- | --- |
+| auto-68 | 28 Dec 2026, 14:11 | feat(web): choose who to be tonight, and see if a stranger saw it (#19) (22a693a) |
 | auto-66 | 28 Dec 2026, 12:47 | feat(web): give the talk games a real table and let people write cards (#18) (faddbcf) |
 | auto-64 | 28 Dec 2026, 12:12 | feat(web): make the board games look and move like real ones (#17) (cbdf8eb) |
 | auto-62 | 28 Dec 2026, 11:43 | docs: add the foundation rule (#16) (f9e6b4f) |
