@@ -4,6 +4,7 @@ Newest first. Each version has a git tag with the same name.
 
 | Version | When (IST) | What changed |
 | --- | --- | --- |
+| auto-64 | 28 Dec 2026, 12:12 | feat(web): make the board games look and move like real ones (#17) (cbdf8eb) |
 | auto-62 | 28 Dec 2026, 11:43 | docs: add the foundation rule (#16) (f9e6b4f) |
 | auto-60 | 28 Dec 2026, 10:09 | fix(web): faces people pick keep their colours at night (#15) (1545037) |
 | auto-57 | 28 Dec 2026, 10:05 | feat: call it Orbiit everywhere people read the name (#14) (8c24c06) |
