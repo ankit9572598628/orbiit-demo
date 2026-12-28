@@ -4,6 +4,7 @@ Newest first. Each version has a git tag with the same name.
 
 | Version | When (IST) | What changed |
 | --- | --- | --- |
+| auto-57 | 28 Dec 2026, 10:05 | feat: call it Orbiit everywhere people read the name (#14) (8c24c06) |
 | auto-55 | 28 Dec 2026, 03:23 | fix(web): one whole search bar in World, with a clear button a thumb can hit (#13) (86d2a78) |
 | auto-53 | 28 Dec 2026, 03:04 | feat: search in World, and topics people name themselves (#12) (a9dd8f1) |
 | auto-50 | 28 Dec 2026, 02:53 | feat: Bitching section, For you and See translation (#11) (58496f0) |
