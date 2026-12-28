@@ -4,6 +4,7 @@ Newest first. Each version has a git tag with the same name.
 
 | Version | When (IST) | What changed |
 | --- | --- | --- |
+| auto-62 | 28 Dec 2026, 11:43 | docs: add the foundation rule (#16) (f9e6b4f) |
 | auto-60 | 28 Dec 2026, 10:09 | fix(web): faces people pick keep their colours at night (#15) (1545037) |
 | auto-57 | 28 Dec 2026, 10:05 | feat: call it Orbiit everywhere people read the name (#14) (8c24c06) |
 | auto-55 | 28 Dec 2026, 03:23 | fix(web): one whole search bar in World, with a clear button a thumb can hit (#13) (86d2a78) |
