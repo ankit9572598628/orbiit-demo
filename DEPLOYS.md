@@ -4,6 +4,7 @@ Newest first. Each version has a git tag with the same name.
 
 | Version | When (IST) | What changed |
 | --- | --- | --- |
+| orbiitchat-142 | 2 Jan 2027, 22:28 | feat: short films in full quality, and seven more videos (#57) (e5d966a) |
 | orbiitchat-137 | 2 Jan 2027, 22:05 | Merge pull request #55 from orbiitchat/staging (0fd513a) |
 | orbiitchat-131 | 2 Jan 2027, 21:49 | Merge pull request #53 from orbiitchat/staging (35ebb14) |
 | orbiitchat-80 | 2 Jan 2027, 13:30 | Merge pull request #34 from orbiitchat/staging (80ed8db) |
