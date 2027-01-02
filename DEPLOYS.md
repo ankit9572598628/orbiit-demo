@@ -4,6 +4,7 @@ Newest first. Each version has a git tag with the same name.
 
 | Version | When (IST) | What changed |
 | --- | --- | --- |
+| orbiitchat-30 | 2 Jan 2027, 09:59 | Merge pull request #13 from orbiitchat/staging (428ac2b) |
 | orbiitchat-9 | 2 Jan 2027, 03:20 | Merge pull request #5 from orbiitchat/staging (10adf21) |
 | auto-75 | 28 Dec 2026, 16:19 | feat: add the pop theme (#22) (1f69bf9) |
 | auto-73 | 28 Dec 2026, 16:16 | feat: show who you wanted to be beside what strangers saw (#21) (ec166f8) |
