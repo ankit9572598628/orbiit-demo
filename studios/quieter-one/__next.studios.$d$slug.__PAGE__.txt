@@ -1,0 +1,44 @@
+1:"$Sreact.fragment"
+2:"/orbiit-demo/_next/static/chunks/3r_y-31b80fct.js"
+3:"/orbiit-demo/_next/static/chunks/2dtucirs35hv6.js"
+4:I[74339,["$2","$3"],"PressSounds"]
+5:I[1453,["$2","$3"],"default"]
+6:"/orbiit-demo/_next/static/chunks/1zxiayg68x1el.js"
+7:I[71653,["$2","$3","$6"],"default"]
+8:I[8451,["$2","$3"],"default"]
+9:"/orbiit-demo/_next/static/chunks/0_bzunqqorjwr.js"
+a:I[53148,["$2","$3","$9"],""]
+13:"/orbiit-demo/_next/static/chunks/07k5cv-i8q0m3.js"
+14:I[81272,["$2","$3","$13"],"FilmDetail"]
+17:"ViewportBoundary"
+18:I[98580,["$2","$3"],"$17"]
+19:"MetadataBoundary"
+1a:I[98580,["$2","$3"],"$19"]
+1b:"$Sreact.suspense"
+:HL["/orbiit-demo/_next/static/chunks/0g7-2gvjfrwkj.css","style"]
+:HL["/orbiit-demo/_next/static/chunks/3mxa9_9lbet23.css","style"]
+c:X
+11:X
+11:C
+12:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[[["$","script","BreadcrumbList",{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://ankit9572598628.github.io/orbiit-demo/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Studios\",\"item\":\"https://ankit9572598628.github.io/orbiit-demo/studios/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"The quieter one\",\"item\":\"https://ankit9572598628.github.io/orbiit-demo/studios/quieter-one/\"}]}"}}],["$","script","VideoObject",{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"VideoObject\",\"name\":\"The quieter one\",\"description\":\"A quiet ring fills only as fast as the quieter person speaks.\",\"thumbnailUrl\":\"https://ankit9572598628.github.io/orbiit-demo/studios/quieter-one.webp\",\"contentUrl\":\"https://ankit9572598628.github.io/orbiit-demo/studios/films/quieter-one.mp4\",\"duration\":\"PT20S\",\"url\":\"https://ankit9572598628.github.io/orbiit-demo/studios/quieter-one/\"}"}}]],["$","$L14",null,{"film":{"slug":"quieter-one","title":"The quieter one","kind":"about","poster":"/studios/quieter-one.webp","description":"A quiet ring fills only as fast as the quieter person speaks.","episodes":[{"number":1,"title":"The quieter one","durationSeconds":20,"src":"/studios/films/quieter-one.mp4","poster":"/studios/quieter-one.webp"}]}}]],[["$","script","script-0",{"src":"/orbiit-demo/_next/static/chunks/07k5cv-i8q0m3.js","async":true}]],"$L15"]}],"p":"$@16","v":null,"s":"$c"}}]]
+f:[["children",{"s":{"n":"slug","t":"d","k":"quieter-one","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@10","v":"$11","s":"$c"},"c":"$Q12"}]]
+d:[["children",{"s":"studios","h":262240,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/orbiit-demo/_next/static/chunks/3mxa9_9lbet23.css","precedence":"next"}]],["$","div",null,{"className":"studios-root","children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]}]]}],"p":"$@e","v":null,"s":"$c"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/orbiit-demo/_next/static/chunks/0g7-2gvjfrwkj.css","precedence":"next"}],["$","script","script-0",{"src":"/orbiit-demo/_next/static/chunks/3r_y-31b80fct.js","async":true}],["$","script","script-1",{"src":"/orbiit-demo/_next/static/chunks/2dtucirs35hv6.js","async":true}]],["$","html",null,{"lang":"en","data-theme":"paper","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[null,["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(()=>{let t=null;try{t=localStorage.getItem('orbit-theme')}catch{}\nif(![\"paper\",\"night\",\"pop\",\"blush\",\"citrus\",\"candy\",\"rain\",\"slate\",\"velvet\",\"sage\",\"ink\"].includes(t))t=matchMedia('(prefers-color-scheme: dark)').matches?'night':'paper';\ndocument.documentElement.dataset.theme=t})();(()=>{const r=Node.prototype.removeChild,i=Node.prototype.insertBefore;\nNode.prototype.removeChild=function(c){if(c.parentNode===this)return r.call(this,c);\nconst f=c.parentNode&&c.parentNode.closest?c.parentNode.closest('font'):null;\nlet t=f;while(t&&t.parentNode!==this)t=t.parentNode;if(t)r.call(this,t);return c};\nNode.prototype.insertBefore=function(n,b){if(b&&b.parentNode!==this){let t=b;while(t&&t.parentNode!==this)t=t.parentNode;\nreturn i.call(this,n,t||null)}return i.call(this,n,b)}})()"}}]]}],["$","body",null,{"className":"o-page","children":[["$","$L4",null,{}],["$","$L5",null,{"parallelRouterKey":"children","error":"$7","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/orbiit-demo/_next/static/chunks/1zxiayg68x1el.js","async":true}]],"template":["$","$L8",null,{}],"notFound":[["$","main",null,{"className":"focus center","children":[["$","h1",null,{"className":"o-title","children":"There's nothing here"}],["$","p",null,{"className":"o-body","children":"The link may be old, or typed wrong."}],["$","$La",null,{"href":"/","className":"o-btn","children":"Go home"}]]}],[]]}]]}]]}]]}],"p":"$@b","v":null,"s":"$c"},"c":"$Qd"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1b",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"The quieter one · Orbiit"}],["$","meta","1",{"name":"description","content":"A quiet ring fills only as fast as the quieter person speaks."}],["$","link","2",{"rel":"manifest","href":"/orbiit-demo/manifest.webmanifest"}],["$","meta","3",{"name":"robots","content":"noindex, nofollow"}],["$","link","4",{"rel":"canonical","href":"https://ankit9572598628.github.io/orbiit-demo/studios/quieter-one/"}],["$","meta","5",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","6",{"name":"apple-mobile-web-app-title","content":"Orbiit"}],["$","meta","7",{"name":"apple-mobile-web-app-status-bar-style","content":"default"}],["$","meta","8",{"property":"og:title","content":"The quieter one · Orbiit"}],["$","meta","9",{"property":"og:description","content":"A quiet ring fills only as fast as the quieter person speaks."}],["$","meta","10",{"property":"og:url","content":"https://ankit9572598628.github.io/orbiit-demo/studios/quieter-one/"}],["$","meta","11",{"property":"og:site_name","content":"Orbiit"}],["$","meta","12",{"property":"og:locale","content":"en_IN"}],["$","meta","13",{"property":"og:image","content":"https://ankit9572598628.github.io/orbiit-demo/share/orbit.png"}],["$","meta","14",{"property":"og:image:width","content":"1200"}],["$","meta","15",{"property":"og:image:height","content":"630"}],["$","meta","16",{"property":"og:image:alt","content":"Orbiit. Talk first, the face comes later."}],["$","meta","17",{"property":"og:type","content":"website"}],["$","meta","18",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","19",{"name":"twitter:title","content":"The quieter one · Orbiit"}],["$","meta","20",{"name":"twitter:description","content":"A quiet ring fills only as fast as the quieter person speaks."}],["$","meta","21",{"name":"twitter:image","content":"https://ankit9572598628.github.io/orbiit-demo/share/orbit.png"}],"$L1c","$L1d","$L1e","$L1f","$L20","$L21"]}]}],null]}],null]}],"p":"$@22","v":null,"s":"$c"}},"u":"$@23","b":"lMLE3MiLppxwtCNfTwkHP"}
+24:I[98580,["$2","$3"],"OutletBoundary"]
+26:I[57175,["$2","$3"],"IconMark"]
+15:["$","$L24",null,{"children":["$","$1b",null,{"name":"Next.MetadataOutlet","children":"$@25"}]}]
+1c:["$","meta","22",{"name":"twitter:image:alt","content":"Orbiit. Talk first, the face comes later."}]
+1d:["$","meta","23",{"name":"twitter:image:width","content":"1200"}]
+1e:["$","meta","24",{"name":"twitter:image:height","content":"630"}]
+1f:["$","link","25",{"rel":"icon","href":"/orbiit-demo/icons/icon.svg"}]
+20:["$","link","26",{"rel":"apple-touch-icon","href":"/orbiit-demo/icons/apple-180.png"}]
+21:["$","$L26","27",{}]
+c:300
+25:null
+23:true
+c:C
+10:"$undefined"
+e:"$undefined"
+b:"$undefined"
+22:"$undefined"
+16:"$undefined"

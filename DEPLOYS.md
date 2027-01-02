@@ -4,6 +4,7 @@ Newest first. Each version has a git tag with the same name.
 
 | Version | When (IST) | What changed |
 | --- | --- | --- |
+| orbiitchat-131 | 2 Jan 2027, 21:49 | Merge pull request #53 from orbiitchat/staging (35ebb14) |
 | orbiitchat-80 | 2 Jan 2027, 13:30 | Merge pull request #34 from orbiitchat/staging (80ed8db) |
 | orbiitchat-37 | 2 Jan 2027, 11:11 | Merge pull request #17 from orbiitchat/staging (370fe56) |
 | orbiitchat-30 | 2 Jan 2027, 09:59 | Merge pull request #13 from orbiitchat/staging (428ac2b) |

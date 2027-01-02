@@ -1,0 +1,1 @@
+.avatar-grid{flex-wrap:wrap;gap:14px;display:flex}.avatar-pick{--avatar-size:68px;cursor:pointer;border:3px solid #0000;border-radius:50%;padding:3px}.avatar-pick:has(:checked){border-color:var(--you-text)}.avatar-pick:has(:focus-visible){outline:3px solid var(--focus);outline-offset:2px}

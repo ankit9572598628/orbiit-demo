@@ -1,0 +1,1 @@
+.events-tabs-wrap{max-width:600px;margin:0 auto;padding:20px 20px 0}.events-tabs-wrap .segments>button{min-height:44px}.events-tabs-wrap+.page{padding-top:20px}@media (min-width:900px){.events-tabs-wrap{padding-top:32px}}@media (min-width:1200px){.events-tabs-wrap:has(+.near-page){max-width:1040px}.events-tabs-wrap:has(+.near-page) .segments{max-width:320px}}

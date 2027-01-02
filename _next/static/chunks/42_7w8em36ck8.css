@@ -1,0 +1,1 @@
+.invite-card{border:1.5px solid var(--you-line);border-radius:var(--radius-lg);background:var(--you-soft);color:var(--ink);justify-items:start;gap:10px;padding:20px;display:grid}.invite-card-head{flex-wrap:wrap;align-items:center;gap:8px;display:flex}.invite-card .o-btn{margin-top:4px}

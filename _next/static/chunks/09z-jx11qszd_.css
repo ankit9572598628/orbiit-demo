@@ -1,0 +1,1 @@
+.shell:has(.live-room) .tabs{display:none}.shell-main:has(>.live-room){flex-direction:column;display:flex}.shell-main>.live-room{flex:1;width:100%;min-height:0}
